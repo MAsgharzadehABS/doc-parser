@@ -1,0 +1,12 @@
+azure-storage-blob
+azure-core
+python-dotenv
+openai
+PyPDF2
+pytesseract
+Pillow
+pdf2image
+pdfplumber
+spacy
+opencv-python
+reportlab

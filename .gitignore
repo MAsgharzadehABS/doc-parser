@@ -1,0 +1,25 @@
+.env
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+.vscode
+
+## Raw Inputs
+raw_inputs/
+poppler-utils/
+poppler/
+test-parsed/
+test-extract/
+test/
+files/
+
+
+
+## Zips
+*.zip
